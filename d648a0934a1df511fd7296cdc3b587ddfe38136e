@@ -16,6 +16,23 @@
       "message": "Tested on a52sxq which is affected by said issue. About every 5th outgoing call has no audio. With this patch, it works fine.",
       "revId": "d648a0934a1df511fd7296cdc3b587ddfe38136e",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f95216c0_1b926847",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 32253
+      },
+      "writtenOn": "2026-12-12T19:25:18Z",
+      "side": 1,
+      "message": "https://review.lineageos.org/c/LineageOS/android_vendor_lineage/+/430370 ?",
+      "revId": "d648a0934a1df511fd7296cdc3b587ddfe38136e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }

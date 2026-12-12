@@ -31,6 +31,7 @@
 #include <utils/Errors.h>
 
 #define AAUDIO_STATE_TIMEOUT_NANO (100 * 1000000L)
+#define AAUDIO_START_TIMEOUT_NANO (1000 * 1000000L)
 #define DEFAULT_SAMPLING_RATE     (8000)
 #define CODEC_TIMEOUT_NANO        (100000)
 
@@ -195,7 +196,7 @@ bool ImsMediaAudioPlayer::Start()
     }
 
     result = AAudioStream_waitForStateChange(
-            mAudioStream, inputState, &nextState, AAUDIO_STATE_TIMEOUT_NANO);
+            mAudioStream, inputState, &nextState, AAUDIO_START_TIMEOUT_NANO);
 
     if (result != AAUDIO_OK)
     {
@@ -485,7 +486,7 @@ void ImsMediaAudioPlayer::restartAudioStream()
     }
 
     result = AAudioStream_waitForStateChange(
-            mAudioStream, inputState, &nextState, 3 * AAUDIO_STATE_TIMEOUT_NANO);
+            mAudioStream, inputState, &nextState, AAUDIO_START_TIMEOUT_NANO);
 
     if (result != AAUDIO_OK)
     {

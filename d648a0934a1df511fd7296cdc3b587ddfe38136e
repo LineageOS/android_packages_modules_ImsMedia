@@ -33,6 +33,24 @@
       "message": "https://review.lineageos.org/c/LineageOS/android_vendor_lineage/+/430370 ?",
       "revId": "d648a0934a1df511fd7296cdc3b587ddfe38136e",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "a3473449_c45923ea",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 25276
+      },
+      "writtenOn": "2026-12-12T19:29:38Z",
+      "side": 1,
+      "message": "Thats a completely different issue...",
+      "parentUuid": "f95216c0_1b926847",
+      "revId": "d648a0934a1df511fd7296cdc3b587ddfe38136e",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
